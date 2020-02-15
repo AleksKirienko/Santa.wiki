@@ -9,3 +9,6 @@ Android app developers: [Gervas Alexandra](https://github.com/AleksKirienko), [T
 
 > Backend for the application "Secret Santa"  
 [Backend](https://github.com/keni0k/shift)
+
+> Presentation:
+[Presentation](https://drive.google.com/open?id=1pn53zhMRELLuxU39giKDslZv4QQeD_af)
